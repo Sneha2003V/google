@@ -43,6 +43,14 @@ export interface Badge {
     icon: LucideIcon;
 }
 
+export interface ReceivedFile {
+  id: string;
+  title: string;
+  subject: string;
+  type: 'video' | 'pdf' | 'quiz';
+  icon: LucideIcon;
+}
+
 export const subjects: Subject[] = [
   {
     id: 'math',
@@ -114,4 +122,10 @@ export const badges: Badge[] = [
     { id: 'b2', name: 'Math Whiz', description: 'Completed all math modules', icon: Sigma },
     { id: 'b3', name: 'Quick Learner', description: 'Finished a chapter in one day', icon: Video },
     { id: 'b4', name: 'Community Helper', description: 'Connected with 5 peers', icon: Users },
+];
+
+export const receivedFiles: ReceivedFile[] = [
+    { id: 'rf1', title: 'Introduction to Algebra', subject: 'Mathematics', type: 'video', icon: Video },
+    { id: 'rf2', title: 'World History: Part 1', subject: 'History', type: 'pdf', icon: FileText },
+    { id: 'rf3', title: 'Biology Basics Quiz', subject: 'Science', type: 'quiz', icon: BrainCircuit },
 ];
