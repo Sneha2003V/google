@@ -1,12 +1,11 @@
 'use client';
 
-import { useFormState } from 'react-dom';
+import { useActionState, useEffect, useRef, useState } from 'react';
 import { classifyDocument, type ClassifyActionState } from '@/app/actions/classify';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
 import { Textarea } from '@/components/ui/textarea';
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
-import { useEffect, useRef, useState } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { Book, BrainCircuit, Loader2 } from 'lucide-react';
 
@@ -14,7 +13,7 @@ const initialState: ClassifyActionState = {};
 
 export function TeacherToolsTab() {
   const { toast } = useToast();
-  const [state, formAction] = useFormState(classifyDocument, initialState);
+  const [state, formAction] = useActionState(classifyDocument, initialState);
   const [isLoading, setIsLoading] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
   
