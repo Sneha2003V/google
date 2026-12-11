@@ -6,7 +6,7 @@ This repo is the **web front end and one AI feature**. The screens work, but the
 
 Built with Next.js, TypeScript, Tailwind CSS and Genkit (Google's toolkit for calling Gemini). It was first made in Firebase Studio.
 
-<a href="https://studio.firebase.google.com/import?url=https%3A%2F%2Fgithub.com%2FSneha2003V%2Fgoogle">
+<a href="https://studio.firebase.google.com/import?url=https%3A%2F%2Fgithub.com%2FSneha2003V%2Fedushare">
   <img
     height="32"
     alt="Continue in Firebase Studio"
